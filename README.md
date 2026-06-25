@@ -18,7 +18,7 @@ Use to create a 3D model of a large area in a specific scale, e.g. whole of Sval
 </p>
 
 <p align="center">
-  <em>Example output from dem_to_stl_tiles.py. Salbard in 1:100.000 scale.</em>
+  <em>Example output after printing from dem_to_stl_tiles.py. Salbard in 1:100.000 scale.</em>
 </p>
 
 
@@ -28,6 +28,10 @@ Use to create a 3D model in any predefined shape.
   1. DEM, DSM or DTM raster file
   2. GeoPackage file
 - Output: STL file of raster cropped with Geopackage file
+
+## Next steps:
+
+After creating the STL files they can be used to create the 3D file for printing them. We used the slicing software Prusa Slicer (https://github.com/prusa3d/PrusaSlicer.git) and Prusa 3D printers with PLA filament.
 
 ---
 This project was funded by iEarth and carried out at the University Center of Svalbard (UNIS).
