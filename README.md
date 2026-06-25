@@ -29,6 +29,14 @@ Use to create a 3D model in any predefined shape.
   2. GeoPackage file
 - Output: STL file of raster cropped with Geopackage file
 
+  <p align="center">
+  <img src="assets/Arctic_Bathimetry_3D.jpg" alt="Tiling Demo" width="700">
+</p>
+
+<p align="center">
+  <em> Bathimetry 3D model within the arctic circle.</em>
+</p>
+
 ## Next steps:
 
 After creating the STL files they can be used to create the 3D file for printing them. We used the slicing software Prusa Slicer (https://github.com/prusa3d/PrusaSlicer.git) and Prusa 3D printers with PLA filament.
