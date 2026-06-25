@@ -13,8 +13,13 @@ Use to create a 3D model of a large area in a specific scale, e.g. whole of Sval
   1. DEM, DSM or DTM raster file in the final extent
 - Output: STL files of whole raster with desired scale and measuerements.
   
-<img width="2048" height="1152" alt="signal-2026-06-24-091750" src="https://github.com/user-attachments/assets/88933bf4-30d6-4fa4-93e3-95d2283e7813" />
+<p align="center">
+  <img src="assets/Svalbard_100000_tiles_image.jpg" alt="Tiling Demo" width="700">
+</p>
 
+<p align="center">
+  <em>Example output from dem_to_stl_tiles.py. Salbard in 1:100.000 scale.</em>
+</p>
 
 
 ### vector_to_stl.py:
