@@ -1,5 +1,5 @@
 # 3D printing in high Arctic education and outreach
-This Github is a collection of Python scripts, that can be used to create STL files from DEMs.
+This Github is a collection of Python scripts, that can be used to create STL files for 3D printing from DEMs.
 
 ## Structure of the Repository
 The structure for the Python files is as follow:
